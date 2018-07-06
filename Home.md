@@ -1,7 +1,7 @@
 #  Welcome to the Dune Wiki
 
 ***
-### > Dune wiki covering all things related to Dune
+> Dune wiki covering all things related to Dune
 
 ***
 
